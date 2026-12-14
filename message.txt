@@ -1,0 +1,9 @@
+# Written by the Sign control page
+CHECK 30
+DAYS MON,TUE,WED,THU,FRI
+HOURS 8-18
+BUTTON NEW
+SAVER OFF
+UNTIL 1797291968
+TEXT
+Hello
