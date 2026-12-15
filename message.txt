@@ -4,5 +4,5 @@ DAYS MON,TUE,WED,THU,FRI
 HOURS 8-18
 BUTTON NEW
 SAVER OFF
-UNTIL 1797361748
-IMAGE door-sign-stepped-out.bmp
+UNTIL 1797379704
+IMAGE door-sign-in-a-meeting.bmp
