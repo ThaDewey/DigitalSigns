@@ -14,8 +14,6 @@
 # The sign re-reads this file every time it wakes, so editing it here and
 # pushing to GitHub is all it takes - the board never needs re-flashing.
 
-MON,WED 12:00-15:00  door-sign-office-hours.bmp
-MON,WED 15:00-18:00  door-sign-teaching-class.bmp
 
 # Safety net. Keep this line last so there is never a time with no image.
 ALL     00:00-24:00  door-sign-default.bmp

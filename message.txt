@@ -1,0 +1,10 @@
+# Written by the Sign control page
+CHECK 30
+DAYS MON,TUE,WED,THU,FRI
+HOURS 8-18
+BUTTON NEW
+SAVER OFF
+UNTIL 1797456184
+IMAGE https://raw.githubusercontent.com/ThaDewey/DigitalSigns/bd20987f57f632a314a89fa484cc704772c79dd8/message.bmp
+TEXT
+You are a  NERD! - Look for your salvation Toward the Nile
