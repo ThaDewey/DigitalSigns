@@ -4,3 +4,6 @@ DAYS MON,TUE,WED,THU,FRI
 HOURS 8-18
 BUTTON NEW
 SAVER OFF
+IMAGE https://raw.githubusercontent.com/ThaDewey/DigitalSigns/bd4bc5a6f9124fb9daf36c9e62cc89163e0bd20c/message.bmp
+TEXT
+Not In - Be in at 10 aM Doctors appointment
