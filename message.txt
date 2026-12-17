@@ -4,7 +4,7 @@ DAYS MON,TUE,WED,THU,FRI
 HOURS 8-18
 BUTTON NEW
 SAVER OFF
-UNTIL 1797537059
-IMAGE https://raw.githubusercontent.com/ThaDewey/DigitalSigns/2060ed22a3465721e3edfbc75e3b7042bae7db63/message.bmp
+UNTIL 1797542120
+IMAGE https://raw.githubusercontent.com/ThaDewey/DigitalSigns/1ff398c77a9e6e4bc056b448a5b21b20a1c7d941/message.bmp
 TEXT
-Out to lunch
+Gone for the day - Baby Doctor
