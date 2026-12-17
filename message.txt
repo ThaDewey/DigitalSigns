@@ -4,3 +4,7 @@ DAYS MON,TUE,WED,THU,FRI
 HOURS 8-18
 BUTTON NEW
 SAVER OFF
+UNTIL 1797537059
+IMAGE https://raw.githubusercontent.com/ThaDewey/DigitalSigns/2060ed22a3465721e3edfbc75e3b7042bae7db63/message.bmp
+TEXT
+Out to lunch
