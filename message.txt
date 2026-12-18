@@ -4,7 +4,7 @@ DAYS MON,TUE,WED,THU,FRI
 HOURS 8-18
 BUTTON NEW
 SAVER OFF
-UNTIL 1797542120
-IMAGE https://raw.githubusercontent.com/ThaDewey/DigitalSigns/1ff398c77a9e6e4bc056b448a5b21b20a1c7d941/message.bmp
+UNTIL 1797580520
+IMAGE https://raw.githubusercontent.com/ThaDewey/DigitalSigns/9633264586fe9343a98beaf36cad7cb9ed5d3561/message.bmp
 TEXT
-Gone for the day - Baby Doctor
+Dialysis - email me
